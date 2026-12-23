@@ -1,4 +1,1 @@
-Login page with credentials 
-
-
-Payment page with credentials 
+gpay 
