@@ -1,0 +1,17 @@
+ //HEADER 
+     
+ GOOGLE 
+
+//main 
+
+Search
+Webstore 
+Gmail
+Images
+Youtube
+
+
+//FOOTER
+
+Do more with AI Mode
+Create images 
